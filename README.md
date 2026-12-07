@@ -87,19 +87,6 @@ flowchart LR
 
 We bring decades of experience across **government and commercial sectors**.
 
-## Open resources
-
-We share some of our work in the open:
-
-| Resource | What it is |
-| --- | --- |
-| [Solutions showcase](https://tiqhub.github.io/tiqhub-poc-showcase/) | Proof-of-concept solutions for Microsoft 365 security and compliance, each with a brief, a demo and a pilot plan |
-| [Offensive security training](https://tiqhub.github.io/tiqhub-offsec-training/) | Cheat sheets, checklists and playbooks for cloud, API, web and AI security testing |
-| [Links library](https://tiqhub.github.io/tiqhub-links-library/) | Curated links for Microsoft 365, Intune, cybersecurity, penetration testing, CMMC and ISO 42001 |
-| [Debloat-Windows](https://github.com/TiQHUB/debloat-windows) | PowerShell script that removes bloatware from Windows 10 and 11 Enterprise, with an Intune wrapper |
-| [Kairos Report Engine](https://github.com/TiQHUB/kairos-report-engine) | Our fork of a self-hosted app for pentest project tracking, a vulnerability library and PDF reports |
-| [Infosec deals](https://github.com/TiQHUB/infosec-deals) | Black Friday and Cyber Monday deals on security tools |
-
 ## Our mission
 
 > *Assist companies in scaling towards the highest quality and productivity levels through process excellence.*
